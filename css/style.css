@@ -1,6 +1,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+/* * {
+  outline: 1px solid rgba(255,0,0,.2);
+} */
 
 *{
     padding: 0;
@@ -47,6 +50,7 @@ body{
     font-weight: 400;
     color: #fff;
     font-size: 16px;
+    background: #070707;
 }
 
 a{text-decoration: none;}
@@ -59,7 +63,8 @@ ul li{list-style: none;}
     
 .wrapper{
     background: linear-gradient(128deg,rgba(0, 0, 0, 1) 0%, rgba(74, 40, 0, 1) 100%);
-    width: 100%; 
+    width: 100%;
+    overflow-x: hidden;
 }
 
 .container{
@@ -68,85 +73,28 @@ ul li{list-style: none;}
   margin: 0 auto;
 }
 
-/* header{
-    padding: 37px 0;
-}
-
-header .logo{
-    text-transform: uppercase;
-    font-size: 29px;
-    font-weight: 800;
-}
-
-header nav{
-    float: right;
-    width: 50%;
-}
-
-header nav ul{
-    display: flex;
-    justify-content: space-between;
-}
-
-header nav ul li a{color: #fff;}
-header nav ul li.active::after{
-    content: "";
-    display: block;
-    width: 40px;
-    height: 5px;
-    background: #DC7000;
-    position: relative;
-    border-radius: 10px;
-    top: 10px;
-    right: 15px;
-}
-
-header nav ul li:not(.active):not(.btn) a:hover {
-    border-bottom: 5px solid #DC7000;
-}
-
-header nav ul li.btn a{
-    background:#FA9021;
-    padding: 9px 17px;
-    border-radius: 5px;
-    transition: all 500ms ease;
-}
-
-header nav ul li.btn a:hover{
-    background: #512b02;
-} */
-
-.hero-info h2{
-    font-size: 20px;
-    font-weight: 700;
-    color: #E87D0E;
-}
-
-.hero-info h1{
-    font-weight: 700;
-    font-size: 50px;
-    width: 479px;
-}
 
 header{
     padding: 44px 0px;
 }
 
-header .logo {
+header .logo,
+footer .blocks .logo{
     font-size: 29px;
     font-weight: 800;
     text-transform: uppercase;
 }
 
 header nav{
-    float: right;
+    float:right;
     width: 50%;
+    z-index:2;
+    position: relative;
 }
 
 header nav ul{
     display: flex;
-    justify-content: space-between;
-   
+    justify-content: space-between;   
 }
 
 header nav ul li a{
@@ -168,58 +116,956 @@ header nav ul li.active::after{
     left: -15px;
 }
 
-header nav ul li.btn {
+header nav ul li.btn a,
+.email .block button{ 
     background-color: #FA9021;
     padding: 10px 30px;
-    border-radius: 5px;
+    border-radius: 20px;
     transition: all 500ms ease;
 }
 
-header nav ul li.btn a:hover{
-    background: #84684a;
+header nav ul li.btn a:hover,
+.email .block button:hover{
+    background: #cf6c01;
 } 
 
+.hero{
+    padding-bottom: 100px;
+    position: relative;
+}
+
+.hero-info{
+    padding-top: 70px;
+    width: 530px;
+   
+}
+
+.hero-info h2{
+    font-size: 20px;
+    font-weight: 700;
+    color: #E87D0E;
+}
+
+.hero-info h1{
+    font-size: 50px;
+}
+
+.hero-info p{
+    font-weight: 500;
+    line-height: 200%;
+}
+
+.hero-info button.btn,
+.hero-about .info .btn{
+    display: inline-block;
+    background: linear-gradient(128deg,rgba(250, 131, 5, 1) 0%, rgba(251, 158, 60, 1) 100%);
+    padding: 12px 30px;
+    border-radius: 20px;
+    color: #fff;
+    margin-top: 50px;
+    transition: 300ms ease;
+}
+
+.hero-info button.btn:hover,
+.hero-about .info .btn:hover,
+.stray-out-descrirption .strayout-info .btn:hover,
+.league-of-legends .lol-info .btn:hover{
+    transform: scale(1.1);
+}
+
+.hero img{
+    position: absolute;
+    top:-150px;
+    right: 0;
+    z-index: 1;
+}
+
+
+
+.tranding{
+    margin-top: 50px;
+}
+
+.tranding h3{
+    font-size: 31px;
+    font-weight: 700;
+}
+
+.tranding .see-all,
+.projects .see-all {
+    color: #fff;
+    background: #25211d;
+    display: block;
+    padding: 17px 30px;
+    border-radius: 10px;
+    float: right;
+    transition:all 500ms ease;
+}
+
+.tranding .see-all:hover,
+.projects .see-all:hover{
+    transform: scale(1.1);
+}
+
+.tranding .games{
+    display: flex;
+    justify-content:space-between;
+    width: 100%;
+    padding: 50px 0;
+}   
+
+.tranding .games span
+{   
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.tranding .games span img{
+    position:relative;
+    top: 5px;
+    left: -2px;
+}
+
+.big-text {
+    margin-top: 50px 0;
+    font-size: 35px;
+    font-weight: 600;
+    width:820px;
+    text-align: center;
+}
+
+.banner{
+    position:relative;
+}
+
+.banner h3{
+    font-size: 30px;
+    font-weight: 600;
+    padding-bottom: 30px;
+}
+
+.banner p{
+    width: 550px;
+    padding-bottom: 30px;
+}
+
+.banner img{
+    width: 100%;
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 2
+}
+
+.banner .ilustration{
+    width:200px;
+    position: absolute;
+    top: 120px;
+    right: 122px;
+    z-index: 1;
+}
+
+.features{
+    background: url(/img/bg.png) no-repeat center center fixed;
+    background-size: cover;
+    padding: 80px 0;
+}
+
+.features h3,
+.features p{
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.features h3{
+    font-size: 30px;
+}
+
+.features .info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.features .info .block{
+    text-align: center;
+    width: 20%;
+    margin: 30px 2%;
+}
+
+.features .info .block img {
+    margin-bottom: 30px;
+}
+
+/* .projects{
+    padding: 80px 0;
+}
+
+.projects h3{
+    font-size: 30px;
+    text-align: center;
+}
+
+.projects p{
+    text-align: center;
+    margin: 40px 0;
+}
+
+.projects .images{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.projects a.see-all{
+    float: none;
+    width: 60px;
+    margin: 0 auto;
+    text-align: center;
+} */
+
+.projects{
+    padding: 100px 0;
+    text-align: center;
+}
+
+.projects h3{
+    font-size: 30px;
+    text-align: center;
+}
+
+.projects p{
+    text-align: center;
+    margin: 30px 0;
+}
+
+.projects .images{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.projects a.see-all{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    float: none;
+    font-family:'Rubik', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.email{
+    padding-bottom: 120px;
+}
+
+.email h3{
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: 600;
+    width: 200px;
+}
+
+.email p{
+    margin: 30px 0;
+    width: 545px;
+}
+
+.email .block{
+    padding: 30px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1C140F;
+    border-radius: 10px;
+}
+
+.email .block h4{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.email .block input{
+    outline: none;
+    width: 385px;
+    padding: 14px 30px;
+    font-family: "Poppins",sans-serif;
+    font-weight: 400; 
+    position: relative;
+    right: -125px;
+    z-index: 1;
+    padding-right: 130px;
+}
+
+.email .block input::placeholder{
+    color: #898989;
+}
+
+.email .block button{
+    color: #fff;
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+footer {
+    background: #070707;
+    padding: 50px 0;
+    position: relative;
+}
+
+footer .blocks{
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .blocks p{
+    width: 300px;
+    margin: 15px 0;
+}
+
+footer .blocks h4{
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    
+}
+
+.footer .blocks ul li{
+    margin-top: 7px;
+    opacity: 0.8;
+}
+
+footer .blocks img{
+    position: relative;
+    top: 90px
+    
+}
+
+footer hr{
+    background: #D2D2D2;
+    height: 0.8px;
+    margin: 30px 0;
+}
+
+footer > p{
+    text-align: center;
+}
+
+.hero-about{
+    position:relative;
+}
+
+/* информация о нас */
+
+.hero-about .info{
+    width: 500px;
+    padding: 150px 0;
+}
+
+.hero-about .transition{
+    font-size: 12px;
+}
+
+.hero-about .about-us,
+.hero-contacts .Contact-us,
+.news{
+    color: #E47500;
+}
+
+.hero-about h1{
+    font-size: 30px;
+    width: 424px;
+    margin: 30px 0;
+}
+
+.hero-about .info p{
+    width: 414px;
+    font-size: 15px;
+}
+
+.hero-about .info .arrow{
+    position: relative;
+    left: 10px;
+}
+
+.hero-about .btn span{
+    position: relative;
+    left: -10px;
+}
+
+.hero-about img{
+    width: 700px;
+    position: absolute;
+    top: 0;
+    right: -150px;
+}
+
+.work{
+    padding: 80px 0;
+}
+
+.work h2{
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+
+.work .blocks{
+    display: flex;
+    justify-content: space-between;
+}
+
+.work .block{
+    width: 378px;
+    border-radius: 10px;
+     background: #1C140F;
+     padding: 60px 30px;
+}
+
+.work .block span{
+    font-size: 14px;
+    line-height: 26px;
+}
+
+.work .block .badge-purple{
+    background: purple;
+    padding: 7px 25px;
+    border-radius: 5px;
+}
+
+.work .block .badge-brown{
+    background: #DC4200;
+    padding: 7px 25px;
+    border-radius: 5px;
+}
+
+.work .block .badge-green{
+    background: #00DC8D;
+    padding: 7px 25px;
+    border-radius: 5px;
+}
+
+.work .block h3{
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.feature-about-us {
+    background: #1C140F;
+    padding: 100px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feature-about-us .info{
+    width: 500px;
+    position: relative;
+    margin-top: 99px;
+    left: -350px;
+}
+
+.feature-about-us .info h2 {
+    font-size: 28px;
+    margin: 30px 0;
+}
+
+.feature-about-us img{
+    position: relative;
+    top: 99px;
+    left: 100px;
+    width: 500px;
+}
+
+.team{
+    padding: 100px 0;
+    background: #010101;
+}
+
+.team > span{
+    font-size: 25px;
+    font-weight: 600;
+    margin-left: 15px;
+}
+
+.team .my-team{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.team .my-team .block{
+    background: #1C140F;
+    width: 300px;
+    margin: 30px 15px;
+    padding: 20px 30px;
+    border-radius: 25px;
+}
+
+/* портфолио */
+
+.page-hero{
+    text-align: center;
+    padding: 80px 0;
+}
+
+.page-hero h1{
+    font-size: 33px;
+    margin: 15px 0;
+}
+
+ .hero-portfolio {
+    display: flex;
+    justify-content: space-between;
+    width: 900px;
+    margin: 30px auto;
+    padding: 30px 50px;
+    background: #1C140F;
+    border-radius: 10px;
+}
+
+.hero-stat{
+    height: 120px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding:0 40px;
+     border-right:1px solid #EEEFF2;
+}
+
+.hero-stat1{
+    height: 120px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding:0 40px;
+}
+
+.hero-stat .block{
+    padding-right: 50px;
+}
+
+.banner-video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 0;
+    gap: 80px;
+}
+
+.banner-video .banner{
+    width: 700px;
+}
+
+.banner-video .info{
+    width: 427px
+}
+
+.banner-video .info h3{
+    font-size: 30px;
+    margin-bottom:12px;
+}
+
+.banner-video .info > p{
+    margin-bottom: 30px;
+}
+
+.banner-video .info-text{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.banner-video > img {
+    position: relative;
+    top: 10px;
+}
+
+.stray-out-descrirption,
+.league-of-legends,
+.crysis{
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    padding: 100px 0;
+}
+
+.strayout-info,
+.lol-info,
+.crysis-info{
+    width: 500px;
+}
+
+.stray-out-descrirption img,
+.league-of-legends img,
+.crysis img{
+    width: 500px;
+    display: block;
+}
+
+.strayout-info h3,
+.lol-info h3,
+.crysis-info h3{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 25px;
+
+}
+.strayout-info p,
+.lol-info p,
+.crysis-info p{
+    margin-bottom: 25px;
+}
+
+.strayout-info .btn,
+     .lol-info .btn,
+     .crysis-info .btn{
+    line-height: 24px;
+    background: #DC7000;
+    padding: 13px 44px;
+    border-radius: 10px;
+    color: #fff;
+    transition: all 500ms ease;
+}
+
+.reviews-list{
+    display:flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.review-card{
+    width: 400px;
+    padding: 30px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    transition: all 500ms ease;
+}
+
+.review-card:hover{
+    border: 2px solid #DC7000;
+}
+
+.review-user{
+    display: flex;
+    align-items: centder;
+    gap: 15px;
+}
+
+.reviews-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+.customer-reviews{
+    padding: 100px 0;
+    background: #1C140F;
+}
+
+
+.customer-reviews h3{
+    font-size: 35px;
+    font-weight: 500;
+    text-align: center;
+    width: 450px;
+    margin: auto;
+    padding-bottom: 30px;
+}
+
+.customer-reviews .container > p{
+    text-align: center;
+    margin-bottom: 60px;
+    width: 555px;
+    margin: auto;
+}
+
+/* .reviews-list{
+    display: flex;
+    gap: 40px;
+    margin-top: 50px;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+
+.review-card{
+    width: 400px;
+    padding: 30px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    transition: all 500ms ease;
+}
+
+.review-card:hover{
+    border:2px solid #DC7000;
+}
+
+.review-user{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.review-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.reviews-list .rating img{
+    position: relative;
+    top: 2px;
+
+} */
+
+
+/* страница Новости */
+
+.hero-news{
+padding: 100px 0;
+text-align: center;
+}
+
+.hero-news h1{
+    font-weight: 600;
+    font-size: 33px;
+    margin: 15px 0;
+}
+
+.hero-news p {
+    margin-bottom: 74px;
+}
+
+/* .Search{
+    background: #1C140F;
+    padding: 8px 100px;
+    border-radius: 10px;
+    background: url('/img/search.png') no-repeat 20px center;
+    background-size: 15px;
+    padding-left: 45px;
+}
+
+.Search::placeholder{
+    color: #fff;
+} */
+
+.search-box{
+    position: relative;
+    width: 300px;
+    margin: auto;
+}
+
+.search-box input{
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border-radius: 10px;
+    background: #1C140F;
+    color: #fff;
+}
+
+.search-box img{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+}
+
+.hero-news{
+    padding: 100px 0;
+}
+
+.block-news{
+    width:580px;
+}
+
+.block-news img{
+    width: 580px;  
+    margin-bottom: 10px;
+}
+
+.news-meta{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.block-news .blue{
+    background: #3760f7;
+    padding: 10px 20px;
+    color: #fff;
+}
+
+.info-news{
+    width: 525px;
+}
+
+.info-news h3{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.info-news p{
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* .hero-news hr{
+height: 0.8px;
+background:#A5A5A5;
+margin: 30px 0;
+} */
+
+.divider {
+  height: 0.8px;
+  background: #A5A5A5;
+  margin: 20px 0;
+  margin: 90px 0;
+}
+
+.Lorem{
+    padding-bottom: 100px;
+}
+
+.all-news {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    
+}
+
+.block-posts{
+    display: flex;
+    gap: 30px;
+}
+
+.posts-feed{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.block-posts .news-meta{
+    margin-top: 30px;
+}
+
+.block-posts h3{
+    font-size: 23px;
+    font-weight: 600;
+    width: 392px;
+    margin-top: 23px;
+}
+
+.block-posts .pink{
+    background: pink;
+    padding: 10px 30px;
+}
 
 
 
 
+/* Страница контакты */
 
+.hero-contacts{
+    text-align: center;
+    margin-top: 100px;
+}
 
+.hero-contacts h1{
+    font-size: 33px;
+    margin: 30px 0;
+}
 
+.hero-contacts p{
+    text-align: center;
+}
 
+.hero-contacts img{
+    width: 1000px;
+    margin: 80px auto;
+}
 
+.feedback {
+    padding: 70px 0;
+    background: #070707;
+}
 
+.feedback h2{
+    text-align: center;
+    font-weight: 500;
+    font-size: 30px;
+}
 
+.feedback p{
+    text-align: center;
+    margin-top: 10px;
+}
 
+.feedback form {
+    margin: 80px auto;
+    width: 600px;
+}
 
+.feedback form .inline{
+    display: flex;
+    justify-content: space-between;
+} 
 
+.feedback form .inline > div {
+    width: 50%;
+}
 
+.feedback form label{
+    color: #4F4F4F;
+}
 
+.feedback form input,
+.feedback form textarea{
+    border: 0.6px solid #CECECE;
+    background: #2C2420;
+    border-radius: 10px;
+    display: block;
+    width: 90%;
+    padding: 15px 10px;
+    outline: none;
+    color: #fff;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
 
+.feedback form .one-line{
+    width: 96%;
+}
 
+.feedback form textarea{
+    resize: none;
+    height: 200px;
+}
 
+.feedback form button{
+background: #DC7000;
+line-height: 37px;
+padding:10px 48px;
+border-radius: 10px;
+float: right;
+margin-top: 30px;
+color: #fff;
+cursor: pointer;
+transition: all 500ms ease;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.feedback form button:hover{
+    background: rgb(127, 17, 17);
+}
 
 
 
